@@ -1,0 +1,8 @@
+{
+  "name": "claude-session-recall",
+  "description": "Recall and summarize recent Claude Code sessions for the current working directory. Parses JSONL session logs to bring previous conversation context into the current session.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ben Weisburd"
+  }
+}
